@@ -1,0 +1,14 @@
+[Desktop Entry]
+# Pfade an dein Installationsverzeichnis anpassen (Exec und Path).
+Type=Application
+Name=Sift
+GenericName=Mail-Vorsortierung
+Comment=Lokale KI-Vorsortierung eingehender Mails (Ollama, IMAP)
+Exec=python3 /home/USER/sift/gui.py
+Path=/home/USER/sift
+Icon=mail-send
+Terminal=false
+Categories=Network;Email;
+Keywords=mail;imap;triage;ollama;ki;sift;
+StartupNotify=true
+StartupWMClass=de.dennishohmann.Sift

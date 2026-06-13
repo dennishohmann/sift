@@ -1,0 +1,15 @@
+# Virtual environments
+.venv/
+.venv-gui/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Config & runtime data live in XDG dirs (~/.config/sift, ~/.local/state/sift),
+# never in the repo. These patterns are only a safety net.
+config.yaml
+rules.yaml
+state.json
+suggestions.yaml
+learned_context.yaml

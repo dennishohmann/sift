@@ -1,0 +1,4 @@
+PyYAML>=6.0
+requests>=2.31
+keyring>=24
+imap-tools>=1.13
